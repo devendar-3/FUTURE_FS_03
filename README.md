@@ -1,1 +1,3 @@
 # FUTURE_FS_03
+https://future-fs-03-lac.vercel.app/
+I developed a professional website for Habibi Restaurant, located at Gurudwar Junction, Vizag, to strengthen its online presence and attract more customers. The website showcases the restaurant's menu, ambiance, contact details, and reservation options in a user-friendly format. By providing customers with easy access to information and online table booking, the website improves customer engagement and convenience. It also helps the business increase brand visibility, build credibility, and reach a wider audience through digital marketing and search engine optimization, ultimately contributing to higher customer footfall and business growth.
