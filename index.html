@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habibi Restaurant | Gurudwar Junction, Vizag</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins',sans-serif;
+    }
+
+    body{
+        background:#f9f9f9;
+        color:#333;
+        line-height:1.6;
+    }
+
+    /* Header */
+    header{
+        background:#111;
+        color:white;
+        padding:20px 8%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        position:sticky;
+        top:0;
+        z-index:100;
+    }
+
+    .logo{
+        font-size:32px;
+        font-weight:700;
+        color:#ff9800;
+    }
+
+    nav ul{
+        list-style:none;
+        display:flex;
+        gap:30px;
+    }
+
+    nav a{
+        text-decoration:none;
+        color:white;
+        font-weight:500;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        color:#ff9800;
+    }
+
+    /* Hero Section */
+    .hero{
+        height:90vh;
+        background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400');
+        background-size:cover;
+        background-position:center;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        color:white;
+        padding:20px;
+    }
+
+    .hero-content h1{
+        font-size:60px;
+        margin-bottom:20px;
+    }
+
+    .hero-content p{
+        font-size:22px;
+        margin-bottom:30px;
+    }
+
+    .btn{
+        background:#ff9800;
+        color:white;
+        padding:14px 30px;
+        text-decoration:none;
+        border-radius:30px;
+        font-weight:600;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#e68900;
+    }
+
+    /* Sections */
+    section{
+        padding:80px 10%;
+    }
+
+    .section-title{
+        text-align:center;
+        font-size:40px;
+        color:#111;
+        margin-bottom:40px;
+    }
+
+    /* About */
+    .about{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:40px;
+        align-items:center;
+    }
+
+    .about img{
+        width:100%;
+        border-radius:15px;
+    }
+
+    /* Menu */
+    .menu-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:25px;
+    }
+
+    .menu-card{
+        background:white;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    .menu-card h3{
+        color:#ff9800;
+        margin-bottom:10px;
+    }
+
+    .price{
+        font-size:22px;
+        font-weight:bold;
+        color:#111;
+        margin-top:10px;
+    }
+
+    /* Features */
+    .features{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:30px;
+    }
+
+    .feature-box{
+        background:white;
+        padding:30px;
+        border-radius:15px;
+        text-align:center;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Contact */
+    .contact-container{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:40px;
+    }
+
+    form{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    input, textarea{
+        padding:15px;
+        border:1px solid #ccc;
+        border-radius:10px;
+    }
+
+    button{
+        background:#ff9800;
+        color:white;
+        border:none;
+        padding:15px;
+        border-radius:10px;
+        cursor:pointer;
+        font-size:16px;
+    }
+
+    button:hover{
+        background:#e68900;
+    }
+
+    footer{
+        background:#111;
+        color:white;
+        text-align:center;
+        padding:25px;
+    }
+
+    @media(max-width:768px){
+
+        .hero-content h1{
+            font-size:40px;
+        }
+
+        .about,
+        .contact-container{
+            grid-template-columns:1fr;
+        }
+
+        nav ul{
+            gap:15px;
+            font-size:14px;
+        }
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Habibi</div>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#services">Why Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Habibi Restaurant</h1>
+        <p>Authentic Flavors • Memorable Dining • Premium Experience</p>
+
+        <a href="#contact" class="btn">Reserve a Table</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Habibi</h2>
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800"
+        alt="Restaurant">
+
+        <div>
+            <h3>Experience the Taste of Excellence</h3>
+
+            <p>
+                Located at Gurudwar Junction, Visakhapatnam, Habibi Restaurant
+                offers a perfect blend of delicious cuisine, warm hospitality,
+                and an unforgettable dining atmosphere.
+            </p>
+
+            <br>
+
+            <p>
+                Our chefs carefully prepare every dish using premium ingredients
+                to deliver authentic flavors that satisfy every food lover.
+            </p>
+
+            <br>
+
+            <p>
+                Whether it's family dinners, celebrations, or casual meetups,
+                Habibi is the perfect destination.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="menu">
+
+    <h2 class="section-title">Popular Menu</h2>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <h3>Chicken Biryani</h3>
+            <p>Traditional aromatic biryani with authentic spices.</p>
+            <div class="price">₹299</div>
+        </div>
+
+        <div class="menu-card">
+            <h3>Grilled Chicken</h3>
+            <p>Perfectly marinated and grilled to perfection.</p>
+            <div class="price">₹349</div>
+        </div>
+
+        <div class="menu-card">
+            <h3>Butter Chicken</h3>
+            <p>Creamy tomato-based curry with tender chicken.</p>
+            <div class="price">₹329</div>
+        </div>
+
+        <div class="menu-card">
+            <h3>Falafel Platter</h3>
+            <p>Crispy falafel served with hummus and pita bread.</p>
+            <div class="price">₹249</div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="services">
+
+    <h2 class="section-title">Why Choose Habibi?</h2>
+
+    <div class="features">
+
+        <div class="feature-box">
+            <h3>🍽 Quality Food</h3>
+            <p>Fresh ingredients and authentic recipes in every dish.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>⭐ Premium Service</h3>
+            <p>Friendly staff dedicated to exceptional customer experience.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🎉 Family Friendly</h3>
+            <p>Comfortable ambience suitable for all occasions.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📍 Prime Location</h3>
+            <p>Conveniently located at Gurudwar Junction, Vizag.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2 class="section-title">Contact & Reservations</h2>
+
+    <div class="contact-container">
+
+        <div>
+
+            <h3>Visit Us</h3>
+
+            <p><strong>Restaurant:</strong> Habibi Restaurant</p>
+
+            <p><strong>Location:</strong> Gurudwar Junction, Visakhapatnam, Andhra Pradesh</p>
+
+            <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+
+            <p><strong>Email:</strong> info@habibirestaurant.com</p>
+
+            <br>
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday – Sunday</p>
+
+            <p>11:00 AM – 11:00 PM</p>
+
+        </div>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <textarea rows="5" placeholder="Reservation Details"></textarea>
+
+            <button type="submit">Book a Table</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Habibi Restaurant | Gurudwar Junction, Vizag</p>
+
+    <p>Designed as a Local Business Live Project</p>
+
+</footer>
+
+</body>
+</html>
